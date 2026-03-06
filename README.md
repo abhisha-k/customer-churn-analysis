@@ -99,3 +99,39 @@ These insights help businesses design targeted retention strategies.
 ---
 
 ## Project Structure
+
+```
+
+Customer-Churn-Analysis
+│
+├── data
+│ └── telco_churn_dataset.csv
+│
+├── notebooks
+│ └── churn_analysis.ipynb
+│
+├── outputs
+│ ├── final_predictions.csv
+│ └── feature_importance.csv
+│
+├── powerbi
+│ └── churn_dashboard.pbix
+│
+└── README.md
+
+```
+
+---
+
+## Future Improvements
+- Deploy churn prediction model as a web application
+- Implement advanced models such as XGBoost
+- Add customer segmentation using clustering
+- Integrate real-time dashboards
+
+---
+
+## Conclusion
+This project demonstrates how machine learning and data visualization can work together to identify customer churn patterns and support data-driven decision making.
+```
+
